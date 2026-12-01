@@ -20,7 +20,7 @@ Estou concluindo **Análise e Desenvolvimento de Sistemas** na UNIP (dez/2026), 
  
 ### 🛠️ Stack
  
-**No dia a dia**
+#### No dia a dia
  
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="42" alt="SQL Server" title="SQL Server"/>&nbsp;&nbsp;
@@ -32,7 +32,7 @@ Estou concluindo **Análise e Desenvolvimento de Sistemas** na UNIP (dez/2026), 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="Git" title="Git"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="42" alt="Postman" title="Postman"/>
 </p>
-**Base acadêmica**
+#### Base acadêmica
  
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="36" alt="Java" title="Java"/>&nbsp;
@@ -44,7 +44,7 @@ Estou concluindo **Análise e Desenvolvimento de Sistemas** na UNIP (dez/2026), 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="36" alt="Android Studio" title="Android Studio"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="36" alt="Figma" title="Figma"/>
 </p>
-**Estudando agora**
+#### Estudando agora
  
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" height="36" alt="Selenium" title="Selenium"/>&nbsp;
