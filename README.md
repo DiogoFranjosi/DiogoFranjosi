@@ -23,9 +23,9 @@ Estou concluindo **Análise e Desenvolvimento de Sistemas** na UNIP (dez/2026), 
 <h4>No dia a dia</h4>
  
 <p>
-  <img src="./assets/sqlserver.svg" height="42" alt="SQL Server" title="SQL Server"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="42" alt="SQL Server" title="SQL Server"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="42" alt="Oracle" title="Oracle"/>&nbsp;&nbsp;
-  <img src="./assets/soap.svg" height="42" alt="SOAP" title="SOAP (web services)"/>&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xml/xml-original.svg" height="42" alt="SOAP / XML" title="SOAP / XML"/>&nbsp;&nbsp;
   <img src="./assets/coldfusion.svg" height="42" alt="ColdFusion" title="ColdFusion (CFML)"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="42" alt="JavaScript" title="JavaScript"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg" height="42" alt="Azure DevOps" title="Azure DevOps"/>&nbsp;&nbsp;
