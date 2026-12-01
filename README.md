@@ -10,7 +10,7 @@
  
 ### 👋 Sobre mim
  
-Sou **Desenvolvedor Júnior na ItPower**, onde atuo no projeto **Zurich Agiliza**, uma plataforma de gestão de sinistros. No dia a dia, trabalho com **integrações via web services SOAP**, sustentação do sistema e desenvolvimento de melhorias, usando SQL Server, Oracle e Azure DevOps.
+Sou **Desenvolvedor Júnior**, onde atuo no projeto **Zurich Agiliza**, uma plataforma de gestão de sinistros. No dia a dia, trabalho com **integrações via web services SOAP**, sustentação do sistema e desenvolvimento de melhorias, usando SQL Server, Oracle e Azure DevOps.
  
 Antes, atuei em integrações via **APIs REST** entre o sistema da AON Transporters e seguradoras como Sompo, Akad e Tokio Marine.
  
@@ -61,8 +61,6 @@ Estou concluindo **Análise e Desenvolvimento de Sistemas** na UNIP (dez/2026), 
 </p>
 <p align="center"><sub>Clique em um card para abrir o site.</sub></p>
 ---
- 
-### 🟡 Atividade
  
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiogoFranjosi/DiogoFranjosi/output/pacman-contribution-graph-dark.svg">
