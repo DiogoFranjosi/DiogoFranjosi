@@ -8,27 +8,13 @@
 </p>
 ---
  
-### 📨 Sobre mim
+### 👋 Sobre mim
  
-> Como passo o dia trabalhando com integrações SOAP, achei justo me apresentar num envelope.
+Sou **Desenvolvedor Júnior na ItPower**, onde atuo no projeto **Zurich Agiliza**, uma plataforma de gestão de sinistros. No dia a dia, trabalho com **integrações via web services SOAP**, sustentação do sistema e desenvolvimento de melhorias, usando SQL Server, Oracle e Azure DevOps.
  
-```xml
-<soap:Envelope xmlns:soap="http://schemas.xmlsoap.org/soap/envelope/">
-  <soap:Body>
-    <Desenvolvedor>
-      <nome>Diogo Franjosi</nome>
-      <cargo>Desenvolvedor Júnior</cargo>
-      <empresa>ItPower</empresa>
-      <projetoAtual>Zurich Agiliza — plataforma de gestão de sinistros</projetoAtual>
-      <foco>Integrações SOAP · Sustentação · Melhorias</foco>
-      <experienciaAnterior>Integrações via API REST com seguradoras (AON Transporters)</experienciaAnterior>
-      <formacao>Análise e Desenvolvimento de Sistemas — UNIP (conclusão em dez/2026)</formacao>
-      <estudando>Automação de testes com Java, Selenium e Cucumber</estudando>
-      <curiosidade>Fui Aspirante a Oficial R2 de Comunicações no Exército Brasileiro</curiosidade>
-    </Desenvolvedor>
-  </soap:Body>
-</soap:Envelope>
-```
+Antes, atuei em integrações via **APIs REST** entre o sistema da AON Transporters e seguradoras como Sompo, Akad e Tokio Marine.
+ 
+Estou concluindo **Análise e Desenvolvimento de Sistemas** na UNIP (dez/2026), tenho formação técnica em TI pelo ITB e hoje estudo **automação de testes** com Java, Selenium e Cucumber. Antes da tecnologia, fui Aspirante a Oficial R2 de Comunicações no Exército Brasileiro.
  
 ---
  
@@ -40,12 +26,12 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="42" alt="SQL Server" title="SQL Server"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="42" alt="Oracle" title="Oracle"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xml/xml-original.svg" height="42" alt="SOAP / XML" title="SOAP / XML"/>&nbsp;&nbsp;
+  <img src="./assets/coldfusion.svg" height="42" alt="ColdFusion" title="ColdFusion (CFML)"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="42" alt="JavaScript" title="JavaScript"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg" height="42" alt="Azure DevOps" title="Azure DevOps"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="Git" title="Git"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="42" alt="Postman" title="Postman"/>
 </p>
-<img src="https://img.shields.io/badge/ColdFusion_(CFML)-1D7DBE?style=flat-square" alt="ColdFusion"/>
 **Base acadêmica**
  
 <p>
@@ -74,4 +60,13 @@
   <a href="https://meu-portfolio-profisional.vercel.app/"><img src="./assets/portfolio.svg" width="32%" alt="Portfólio profissional"/></a>
 </p>
 <p align="center"><sub>Clique em um card para abrir o site.</sub></p>
+---
+ 
+### 🟡 Atividade
+ 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiogoFranjosi/DiogoFranjosi/output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/DiogoFranjosi/DiogoFranjosi/output/pacman-contribution-graph.svg">
+  <img alt="Pac-Man percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/DiogoFranjosi/DiogoFranjosi/output/pacman-contribution-graph.svg" width="100%">
+</picture>
  
