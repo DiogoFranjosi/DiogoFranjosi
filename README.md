@@ -10,7 +10,7 @@
  
 ### 👋 Sobre mim
  
-Sou **Desenvolvedor Júnior**, onde atuo no projeto **Zurich Agiliza**, uma plataforma de gestão de sinistros. No dia a dia, trabalho com **integrações via web services SOAP**, sustentação do sistema e desenvolvimento de melhorias, usando SQL Server, Oracle e Azure DevOps.
+Sou **Desenvolvedor Júnior na ItPower**, onde atuo no projeto **Zurich Agiliza**, uma plataforma de gestão de sinistros. No dia a dia, trabalho com **integrações via web services SOAP**, sustentação do sistema e desenvolvimento de melhorias, usando SQL Server, Oracle e Azure DevOps.
  
 Antes, atuei em integrações via **APIs REST** entre o sistema da AON Transporters e seguradoras como Sompo, Akad e Tokio Marine.
  
@@ -20,19 +20,19 @@ Estou concluindo **Análise e Desenvolvimento de Sistemas** na UNIP (dez/2026), 
  
 ### 🛠️ Stack
  
-#### No dia a dia
+<h4>No dia a dia</h4>
  
 <p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="42" alt="SQL Server" title="SQL Server"/>&nbsp;&nbsp;
+  <img src="./assets/sqlserver.svg" height="42" alt="SQL Server" title="SQL Server"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="42" alt="Oracle" title="Oracle"/>&nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xml/xml-original.svg" height="42" alt="SOAP / XML" title="SOAP / XML"/>&nbsp;&nbsp;
+  <img src="./assets/soap.svg" height="42" alt="SOAP" title="SOAP (web services)"/>&nbsp;&nbsp;
   <img src="./assets/coldfusion.svg" height="42" alt="ColdFusion" title="ColdFusion (CFML)"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="42" alt="JavaScript" title="JavaScript"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg" height="42" alt="Azure DevOps" title="Azure DevOps"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="42" alt="Git" title="Git"/>&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postman/postman-original.svg" height="42" alt="Postman" title="Postman"/>
 </p>
-#### Base acadêmica
+<h4>Base acadêmica</h4>
  
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="36" alt="Java" title="Java"/>&nbsp;
@@ -44,7 +44,7 @@ Estou concluindo **Análise e Desenvolvimento de Sistemas** na UNIP (dez/2026), 
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg" height="36" alt="Android Studio" title="Android Studio"/>&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="36" alt="Figma" title="Figma"/>
 </p>
-#### Estudando agora
+<h4>Estudando agora</h4>
  
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" height="36" alt="Selenium" title="Selenium"/>&nbsp;
@@ -61,6 +61,8 @@ Estou concluindo **Análise e Desenvolvimento de Sistemas** na UNIP (dez/2026), 
 </p>
 <p align="center"><sub>Clique em um card para abrir o site.</sub></p>
 ---
+ 
+### 🟡 Atividade
  
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DiogoFranjosi/DiogoFranjosi/output/pacman-contribution-graph-dark.svg">
